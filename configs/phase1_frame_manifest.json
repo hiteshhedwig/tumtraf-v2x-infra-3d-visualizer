@@ -1,0 +1,348 @@
+{
+  "project": "tum_v2x_bev_calibration_lab",
+  "phase": "phase1_static_3d_scene",
+  "source": "CoopDet3D processed train PKL",
+  "target_frame": "1688626046_047552884_s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered",
+  "target_time": "1688626046_047552884",
+  "train_pkl": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/data/processed/tumtraf_v2x_coopdet3d_processed/tumtraf_v2x_nusc_infos_train.pkl",
+  "train_index": 153,
+  "paths": {
+    "registered_lidar_path": "data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered/1688626046_047552884_s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered.bin",
+    "registered_lidar_resolved": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered/1688626046_047552884_s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered.bin",
+    "registered_lidar_exists": true,
+    "infrastructure_lidar_path": "data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/s110_lidar_ouster_south/1688626046_047552884_s110_lidar_ouster_south.bin",
+    "infrastructure_lidar_resolved": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/s110_lidar_ouster_south/1688626046_047552884_s110_lidar_ouster_south.bin",
+    "infrastructure_lidar_exists": true,
+    "vehicle_lidar_path": "data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/vehicle_lidar_robosense/1688626046_090923548_vehicle_lidar_robosense.bin",
+    "vehicle_lidar_resolved": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset_processed/train/point_clouds/vehicle_lidar_robosense/1688626046_090923548_vehicle_lidar_robosense.bin",
+    "vehicle_lidar_exists": true,
+    "label_path": "data/tumtraf_v2x_cooperative_perception_dataset/train/labels_point_clouds/s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered/1688626046_047552884_s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered.json",
+    "label_resolved": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset/train/labels_point_clouds/s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered/1688626046_047552884_s110_lidar_ouster_south_and_vehicle_lidar_robosense_registered.json",
+    "label_exists": true
+  },
+  "frame_metadata": {
+    "timestamp": 1688626046.0475528,
+    "location": "s110",
+    "vehicle2infrastructure": [
+      [
+        -0.0151457,
+        -0.9995361,
+        0.0264209,
+        31.8533498
+      ],
+      [
+        0.9998818,
+        -0.0152107,
+        -0.0022579,
+        -27.6392688
+      ],
+      [
+        0.0026587,
+        0.0263835,
+        0.9996484,
+        -5.7037917
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "gt_names_count": 32,
+    "gt_boxes_shape": [
+      32,
+      7
+    ]
+  },
+  "cameras": {
+    "s110_camera_basler_south1_8mm": {
+      "group": "infrastructure_cams",
+      "name": "s110_camera_basler_south1_8mm",
+      "data_path": "data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_south1_8mm/1688626046_069968598_s110_camera_basler_south1_8mm.jpg",
+      "resolved_image_path": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_south1_8mm/1688626046_069968598_s110_camera_basler_south1_8mm.jpg",
+      "image_exists": true,
+      "available_keys": [
+        "data_path",
+        "type",
+        "lidar2image",
+        "sensor2lidar",
+        "camera_intrinsics",
+        "timestamp"
+      ],
+      "lidar2image": [
+        [
+          1279.2752685546875,
+          -862.9254760742188,
+          -443.6558532714844,
+          -16164.33203125
+        ],
+        [
+          -57.0079345703125,
+          -67.92432403564453,
+          -1461.7852783203125,
+          -806.9259033203125
+        ],
+        [
+          0.7901272773742676,
+          0.34281811118125916,
+          -0.508108913898468,
+          3.678680419921875
+        ]
+      ],
+      "sensor2lidar": [
+        [
+          0.41204962134361267,
+          -0.45377758145332336,
+          0.7901275753974915,
+          2.158824920654297
+        ],
+        [
+          -0.9107831716537476,
+          -0.23010845482349396,
+          0.3428186774253845,
+          -15.576550483703613
+        ],
+        [
+          0.026251619681715965,
+          -0.8608925342559814,
+          -0.5081084966659546,
+          0.08758776634931564
+        ]
+      ],
+      "camera_intrinsics": [
+        [
+          1400.3096923828125,
+          0.0,
+          967.7899780273438
+        ],
+        [
+          0.0,
+          1403.0411376953125,
+          581.719482421875
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "s110_camera_basler_south2_8mm": {
+      "group": "infrastructure_cams",
+      "name": "s110_camera_basler_south2_8mm",
+      "data_path": "data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_south2_8mm/1688626046_069091617_s110_camera_basler_south2_8mm.jpg",
+      "resolved_image_path": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_south2_8mm/1688626046_069091617_s110_camera_basler_south2_8mm.jpg",
+      "image_exists": true,
+      "available_keys": [
+        "data_path",
+        "type",
+        "lidar2image",
+        "sensor2lidar",
+        "camera_intrinsics",
+        "timestamp"
+      ],
+      "lidar2image": [
+        [
+          1546.6322021484375,
+          -436.924072265625,
+          -295.5836181640625,
+          1319.792724609375
+        ],
+        [
+          93.20805358886719,
+          47.90351486206055,
+          -1482.134033203125,
+          687.8478393554688
+        ],
+        [
+          0.7332606315612793,
+          0.5970890522003174,
+          -0.3252885341644287,
+          -1.3011432886123657
+        ]
+      ],
+      "sensor2lidar": [
+        [
+          0.6353517174720764,
+          -0.24219051003456116,
+          0.7332612872123718,
+          -0.037346258759498596
+        ],
+        [
+          -0.7720766067504883,
+          -0.21767300367355347,
+          0.5970892906188965,
+          2.5209505558013916
+        ],
+        [
+          0.015001829713582993,
+          -0.9454957842826843,
+          -0.32528936862945557,
+          0.5432230234146118
+        ]
+      ],
+      "camera_intrinsics": [
+        [
+          1029.279541015625,
+          0.0,
+          982.0311889648438
+        ],
+        [
+          0.0,
+          1122.2781982421875,
+          1129.1480712890625
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "s110_camera_basler_north_8mm": {
+      "group": "infrastructure_cams",
+      "name": "s110_camera_basler_north_8mm",
+      "data_path": "data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_north_8mm/1688626046_052572023_s110_camera_basler_north_8mm.jpg",
+      "resolved_image_path": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset/train/images/s110_camera_basler_north_8mm/1688626046_052572023_s110_camera_basler_north_8mm.jpg",
+      "image_exists": true,
+      "available_keys": [
+        "data_path",
+        "type",
+        "lidar2image",
+        "sensor2lidar",
+        "camera_intrinsics",
+        "timestamp"
+      ],
+      "lidar2image": [
+        [
+          -185.2891082763672,
+          -1504.0633544921875,
+          -525.9215087890625,
+          -23336.12890625
+        ],
+        [
+          -240.26657104492188,
+          220.67222595214844,
+          -1567.2872314453125,
+          6362.2431640625
+        ],
+        [
+          0.6863989233970642,
+          -0.44933679699897766,
+          -0.5717979669570923,
+          -6.750176429748535
+        ]
+      ],
+      "sensor2lidar": [
+        [
+          -0.564602255821228,
+          -0.4583457112312317,
+          0.6863989233970642,
+          0.6420430541038513
+        ],
+        [
+          -0.8248329162597656,
+          0.34314295649528503,
+          -0.4493364989757538,
+          -16.18275260925293
+        ],
+        [
+          -0.02958117052912712,
+          -0.8198609352111816,
+          -0.5717979669570923,
+          1.6824605464935303
+        ]
+      ],
+      "camera_intrinsics": [
+        [
+          1315.158203125,
+          0.0,
+          962.73486328125
+        ],
+        [
+          0.0,
+          1362.7757568359375,
+          580.6482543945312
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "vehicle_camera_basler_16mm": {
+      "group": "vehicle_cams",
+      "name": "vehicle_camera_basler_16mm",
+      "data_path": "data/tumtraf_v2x_cooperative_perception_dataset/train/images/vehicle_camera_basler_16mm/1688626046_052250116_vehicle_camera_basler_16mm.jpg",
+      "resolved_image_path": "/home/cpu-57/heetez/tum_v2x_bev_calibration_lab/external_coopdet3d/data/tumtraf_v2x_cooperative_perception_dataset/train/images/vehicle_camera_basler_16mm/1688626046_052250116_vehicle_camera_basler_16mm.jpg",
+      "image_exists": true,
+      "available_keys": [
+        "data_path",
+        "type",
+        "lidar2image",
+        "sensor2lidar",
+        "camera_intrinsics",
+        "timestamp"
+      ],
+      "lidar2image": [
+        [
+          1019.9299926757812,
+          -2613.286376953125,
+          184.67945861816406,
+          370.718017578125
+        ],
+        [
+          589.8963623046875,
+          -24.0964298248291,
+          -2623.908447265625,
+          -139.3143310546875
+        ],
+        [
+          0.9841844439506531,
+          0.13037696480751038,
+          0.11992818117141724,
+          -0.16647666692733765
+        ]
+      ],
+      "sensor2lidar": [
+        [
+          0.12672871351242065,
+          0.12377692013978958,
+          0.9841849207878113,
+          0.14573077857494354
+        ],
+        [
+          -0.9912245273590088,
+          -0.021800460293889046,
+          0.13037732243537903,
+          0.19717109203338623
+        ],
+        [
+          0.03759336844086647,
+          -0.9920701384544373,
+          0.11992807686328888,
+          -0.022142380475997925
+        ]
+      ],
+      "camera_intrinsics": [
+        [
+          2726.550048828125,
+          0.0,
+          685.2349853515625
+        ],
+        [
+          0.0,
+          2676.639892578125,
+          262.7449951171875
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local env
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Heavy/local data
+data/raw/
+data/processed/
+data/live_cache/
+external/
+external_coopdet3d/
+
+# Generated heavy outputs
+outputs/
+reports/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
